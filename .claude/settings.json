@@ -5,11 +5,17 @@
         "source": "github",
         "repo": "DietrichGebert/ponytail"
       }
+    },
+    "convex": {
+      "source": {
+        "source": "github",
+        "repo": "convex/convex-backend-skill"
+      }
     }
   },
   "enabledPlugins": {
-    "convex@claude-plugins-official": true,
-    "ponytail@ponytail": true
+    "ponytail@ponytail": true,
+    "convex@convex": true
   },
   "hooks": {
     "PostToolUse": [
