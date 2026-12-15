@@ -11,7 +11,7 @@
 - Access Cloudflare bindings via `import { env } from "cloudflare:workers"`. After changing `wrangler.jsonc` run `pnpm run cf-typegen`.
 - For local environment variables and secrets use `.env`, never create `.dev.vars`.
 - To interact with Convex use CLI.
-- Commit + push = automatic deploy of everything.
+- Infrastructure is configured so commit + push = automatic deploy of everything.
 
 ## Development
 
