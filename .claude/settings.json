@@ -1,11 +1,5 @@
 {
   "extraKnownMarketplaces": {
-    "ponytail": {
-      "source": {
-        "source": "github",
-        "repo": "DietrichGebert/ponytail"
-      }
-    },
     "convex": {
       "source": {
         "source": "github",
@@ -14,7 +8,6 @@
     }
   },
   "enabledPlugins": {
-    "ponytail@ponytail": true,
     "convex@convex": true
   },
   "hooks": {
